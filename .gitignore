@@ -1,0 +1,18 @@
+# Node modules
+frontend/node_modules/
+
+# Python cache
+backend/__pycache__/
+
+# Environment files
+backend/.env
+
+# Build artifacts
+dist/
+build/
+next/
+.cache/
+
+# Large data
+backend/uploads/
+backend/outputs/
